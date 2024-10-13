@@ -14,7 +14,11 @@
 
 # MF DOOM
 
-* [MM..FOOD (20th Anniversary Edition)](https://rhymesayers.com/collections/vinyl/products/mf-doom-mm-food-20th-anniversary-vinyl)
+* [MM..FOOD (20th Anniversary Edition)](https://rhymesayers.com/collections/vinyl/products/mf-doom-mm-food-20th-anniversary-vinyl) (check gasdrawls.com too?)
+* [Take Me To Your Leader](https://gasdrawls.com/collections/music/products/king-geedorah-take-me-to-your-leader)
+* [Keys to the Kuffs](https://gasdrawls.com/collections/music/products/jj-doom-keys-to-the-kuff-cd)
+* [Dropout Boogie](https://gasdrawls.com/collections/music/products/your-old-droog-x-mf-doom-dropout-boogie-7-inch)
+* [Special Herbs](https://gasdrawls.com/collections/music?page=2)
 
 # J Dilla
 
