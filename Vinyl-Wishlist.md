@@ -12,6 +12,10 @@
 * [Madvilliany Instrumentals](https://www.stonesthrow.com/store/madvillainy-instrumentals-2/)
 * [Beat Konducta Vol. 5: Dil Cosby Suite](https://www.stonesthrow.com/store/beat-konducta-vol-5-dil-cosby-suite/)
 
+# MF DOOM
+
+* [MM..FOOD (20th Anniversary Edition)](https://rhymesayers.com/collections/vinyl/products/mf-doom-mm-food-20th-anniversary-vinyl)
+
 # J Dilla
 
 * [Ruff Draft Beats](https://www.stonesthrow.com/store/ruff-draft-beats/)
@@ -19,6 +23,7 @@
 # Aesop Rock
 
 * [Ask Anyone](https://rhymesayers.com/collections/vinyl/products/lice-aesop-rock-homeboy-sandman-ask-anyone-7-inch-not-numbered)
+* [Hokey Fright](https://rhymesayers.com/collections/vinyl/products/the-uncluded-hokey-fright?variant=310915135)
 
 # Lootpack
 
@@ -27,14 +32,36 @@
 # Dem Atlas
 
 * [Bad Actress](https://rhymesayers.com/collections/vinyl/products/dem-atlas-bad-actress)
+* [MF DEM](https://rhymesayers.com/collections/vinyl/products/dem-atlas-mf-dem)
 
 # Grieves
 
 * [Running Wild](https://rhymesayers.com/collections/vinyl/products/grieves-running-wild)
+* [Together/Apart](https://rhymesayers.com/collections/vinyl/products/grieves-together-apart)
+
+# Prof
+
+* [Liability](https://rhymesayers.com/collections/vinyl/products/prof-liability)
+* [Pookie Baby](https://rhymesayers.com/collections/vinyl/products/prof-pookie-baby)
+
+# P.O.S
+
+* [We Don't Even Live Here](https://rhymesayers.com/collections/vinyl/products/pos-we-dont-even-live-here1?variant=248500338)
+* [Chill, Dummy](https://rhymesayers.com/collections/vinyl/products/p-o-s-chill-dummy)
+* [Never Better](https://rhymesayers.com/collections/vinyl/products/p-o-s-never-better)
+
+# Eyedea & Abilities
+
+* [By The Throat](https://rhymesayers.com/collections/vinyl/products/eyedea-abilities-by-the-throat)
 
 # Evidence
 
 * [Weather or Not](https://rhymesayers.com/collections/vinyl/products/evidence-weather-or-not)
+* [Cats & Dogs](https://rhymesayers.com/collections/vinyl/products/evidence-cats-dogs)
+
+# Brother Ali
+
+* [Champion EP](https://rhymesayers.com/collections/vinyl/products/brother-ali-champion-ep) (sold out on rhymesayers)
 
 # Miscellaneous
 
