@@ -28,6 +28,14 @@
 
 * [Bad Actress](https://rhymesayers.com/collections/vinyl/products/dem-atlas-bad-actress)
 
+# Grieves
+
+* [Running Wild](https://rhymesayers.com/collections/vinyl/products/grieves-running-wild)
+
+# Evidence
+
+* [Weather or Not](https://rhymesayers.com/collections/vinyl/products/evidence-weather-or-not)
+
 # Miscellaneous
 
 * [I Need A Dollar](https://www.stonesthrow.com/store/i-need-a-dollar-12/)
