@@ -28,7 +28,16 @@ Not included: breadboard and wire/connector interfacing materials, USB/Ethernet 
 
 Digital peripherals that could be integrated into products (i.e. candidates for software and firmware interface development).
 
+**WANTED: I2C/SPI temperature / pressure / air quality (many options), accelerometer and gyroscope (many options).**
+
 * [NeoPixel Stick](https://www.adafruit.com/product/1426) (other one-wire RGB LED products suitable) **$6**
 * [PWM-based ESC](https://www.amazon.com/gp/product/B09F3GLKBG/) (many parts suitable)
 * [Brushless Quadcopter Motor](https://www.amazon.com/gp/product/B09LHC9QRP/) (many parts suitable)
 * [Servo Motors](https://www.amazon.com/gp/product/B0BWJ26PX2/) (many parts suitable)
+
+### Integrated Circuits
+
+* [16-bit DAC, AD5693R](https://www.adafruit.com/product/5811) **$11**
+* [MEMS Microphone, SPW2430](https://www.adafruit.com/product/2716) **$5**
+* [Capacitive Touch, CAP1188](https://www.adafruit.com/product/1602) **$8**
+* [1.3" 128x64 OLED, SSD1306](https://www.adafruit.com/product/938) **$20**
