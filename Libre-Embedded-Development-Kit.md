@@ -1,6 +1,6 @@
 # Bill of Materials
 
-Not included: breadboard and wire/connector interfacing materials, USB/Ethernet cables.
+Not included: breadboard and wire/connector interfacing materials, USB/Ethernet cables, power strip, extension cord and 3D printed assembly.
 
 ## Raspberry Pi
 
