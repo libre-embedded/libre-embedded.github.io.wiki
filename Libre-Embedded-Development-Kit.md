@@ -1,3 +1,7 @@
+# Vision
+
+![pi_tech_demo-dev_high_level](https://github.com/user-attachments/assets/b752acc8-618a-4709-a284-2d5fe167b096)
+
 # Bill of Materials
 
 Not included: breadboard and wire/connector interfacing materials, USB/Ethernet cables, power strip, extension cord and 3D printed assembly.
