@@ -23,3 +23,12 @@ Not included: breadboard and wire/connector interfacing materials, USB/Ethernet 
 ## Bench Equipment
 
 * [Saleae Logic Pro 8](https://www.saleae.com/products/saleae-logic-pro-8) **$1000**
+
+## Parts of Interest
+
+Digital peripherals that could be integrated into products (i.e. candidates for software and firmware interface development).
+
+* [NeoPixel Stick](https://www.adafruit.com/product/1426) (other one-wire RGB LED products suitable) **$6**
+* [PWM-based ESC](https://www.amazon.com/gp/product/B09F3GLKBG/) (many parts suitable)
+* [Brushless Quadcopter Motor](https://www.amazon.com/gp/product/B09LHC9QRP/) (many parts suitable)
+* [Servo Motors](https://www.amazon.com/gp/product/B0BWJ26PX2/) (many parts suitable)
