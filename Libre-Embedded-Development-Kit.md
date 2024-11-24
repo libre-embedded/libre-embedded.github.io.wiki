@@ -18,6 +18,7 @@ Not included: breadboard and wire/connector interfacing materials, USB/Ethernet 
 ## Amazon
 
 * [Travel Router](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5/) **$30**
+* [USB UART](https://www.amazon.com/JESSINIE-Serial-CH340N-Upgrade-Download/dp/B0CLD1THZ1/) (many parts suitable, mainly for loopback testing) **$10**
 
 ## Bench Equipment
 
