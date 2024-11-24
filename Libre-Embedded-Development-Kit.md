@@ -7,5 +7,6 @@
 * [Pi Cooler](https://www.adafruit.com/product/5815) **$5**
 * [Pi Power](https://www.adafruit.com/product/5814) **$12**
 * [Pi Camera](https://www.adafruit.com/product/5660) (other variants also suitable) **$35**
+* [Pi M.2 HAT+](https://www.adafruit.com/product/5902) (third-party hat could also work) **$10**
 * [Pi Pico 2 (RP2350)](https://www.adafruit.com/product/6006) **$5**
 * [Pi Pico (RP2040)](https://www.adafruit.com/product/4864) **$4**
