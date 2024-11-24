@@ -1,5 +1,7 @@
 # Bill of Materials
 
+Not included: breadboard and wire/connector interfacing materials, USB cables.
+
 ## Raspberry Pi
 
 * [Touch Display 2](https://www.adafruit.com/product/6079) **$60**
@@ -8,5 +10,11 @@
 * [Pi Power](https://www.adafruit.com/product/5814) **$12**
 * [Pi Camera](https://www.adafruit.com/product/5660) (other variants also suitable) **$35**
 * [Pi M.2 HAT+](https://www.adafruit.com/product/5902) (third-party hat could also work) **$10**
+* [Pi T-Cobbler](https://www.adafruit.com/product/2028) (other variants also suitable) **$8**
 * [Pi Pico 2 (RP2350)](https://www.adafruit.com/product/6006) **$5**
 * [Pi Pico (RP2040)](https://www.adafruit.com/product/4864) **$4**
+* [Pico Debug Probe](https://www.adafruit.com/product/5699) (could also use any Pi Pico board? only useful for Pico H board variant?) **$12**
+
+## Bench Equipment
+
+*
