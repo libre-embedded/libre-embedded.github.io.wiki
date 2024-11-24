@@ -1,6 +1,6 @@
 # Bill of Materials
 
-Not included: breadboard and wire/connector interfacing materials, USB cables.
+Not included: breadboard and wire/connector interfacing materials, USB/Ethernet cables.
 
 ## Raspberry Pi
 
@@ -15,6 +15,10 @@ Not included: breadboard and wire/connector interfacing materials, USB cables.
 * [Pi Pico (RP2040)](https://www.adafruit.com/product/4864) **$4**
 * [Pico Debug Probe](https://www.adafruit.com/product/5699) (could also use any Pi Pico board? only useful for Pico H board variant?) **$12**
 
+## Amazon
+
+* [Travel Router](https://www.amazon.com/GL-iNet-GL-SFT1200-Secure-Travel-Router/dp/B09N72FMH5/) **$30**
+
 ## Bench Equipment
 
-*
+* [Saleae Logic Pro 8](https://www.saleae.com/products/saleae-logic-pro-8) **$1000**
